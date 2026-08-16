@@ -1,0 +1,15 @@
+venv/
+
+.env
+
+__pycache__/
+*.py[cod]
+
+.vscode/
+
+*.log
+
+assets/training/
+assets/training.zip
+
+test_output.png
